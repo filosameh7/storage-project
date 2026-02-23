@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Storage App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Simple Storage App</h1>
+  <div class="card">
+    <h2>Login (Cookie)</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <div class="buttons">
+      <button onclick="login()">Login</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+    <p id="welcomeMsg"></p>
+  </div>
+
+  <div class="card">
+    <h2>Dark Mode (localStorage)</h2>
+    <button onclick="toggleMode()">Change Mode</button>
+  </div>
+
+  <div class="card">
+    <h2>Session Counter (sessionStorage)</h2>
+    <p id="visitCounter"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
